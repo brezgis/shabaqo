@@ -1,3 +1,5 @@
+<div align="center">
+
 # The Shabaqo Stone: a sign-by-sign trace
 
 An interactive edition of the inscription on the Shabaqo Stone (British Museum EA 498), with every
@@ -6,7 +8,9 @@ Rothöhler (2004), and compared with Breasted's hand copy of 1901.
 
 **Viewer:** <https://shabaqo.brezgis.com/>
 
-![Opening column 60, so that its words are listed at the side, and zooming in on its traced signs](docs/screenshots/demo.webp)
+<img src="docs/screenshots/demo.webp" alt="Opening column 60, so that its words are listed at the side, and zooming in on its traced signs" width="100%">
+
+</div>
 
 ## The monument
 
@@ -43,10 +47,24 @@ Each traced sign is also compared with Breasted's copy. In the viewer these comp
 The text is also read word by word: 603 words with transliteration and English gloss. These readings
 are **provisional** (see [Limitations](#limitations)).
 
-| | |
-|---|---|
-| ![Laying Breasted's hand copy over the signs in red, and then Rothöhler's facsimile in blue](docs/screenshots/layers.webp) | ![Searching for Ptah and opening one of the columns that mention him](docs/screenshots/search.webp) |
-| Breasted's copy of 1901 appears in red over the trace, and Rothöhler's facsimile of 2004 in blue. | A search marks every place where a word occurs, and each mark opens its column. |
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<img src="docs/screenshots/layers.webp" alt="Laying Breasted&#x27;s hand copy over the signs in red, and then Rothöhler&#x27;s facsimile in blue" width="100%">
+
+Breasted's copy of 1901 appears in red over the trace, and Rothöhler's facsimile of 2004 in blue.
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<img src="docs/screenshots/search.webp" alt="Searching for Ptah and opening one of the columns that mention him" width="100%">
+
+A search marks every place where a word occurs, and each mark opens its column.
+
+</td>
+</tr>
+</table>
 
 ## Method
 
