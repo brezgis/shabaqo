@@ -6,7 +6,7 @@ Rothöhler (2004), and compared with Breasted's hand copy of 1901.
 
 **Viewer:** <https://shabaqo.brezgis.com/>
 
-![The viewer: the whole stone with the trace](docs/screenshots/overview.jpg)
+![Opening column 60, so that its words are listed at the side, and zooming in on its traced signs](docs/screenshots/demo.webp)
 
 ## The monument
 
@@ -45,10 +45,8 @@ are **provisional** (see [Limitations](#limitations)).
 
 | | |
 |---|---|
-| ![Trace detail](docs/screenshots/trace.jpg) | ![A column opened word by word](docs/screenshots/column.jpg) |
-| The trace at close range: centre lines of the carved grooves | A column opened word by word, with the sign under the pointer identified |
-| ![Breasted 1901](docs/screenshots/breasted.jpg) | ![Rothöhler 2004](docs/screenshots/rothoehler.jpg) |
-| Breasted's copy of 1901 (red) over the trace | Rothöhler's facsimile (blue) over the trace |
+| ![Laying Breasted's hand copy over the signs in red, and then Rothöhler's facsimile in blue](docs/screenshots/layers.webp) | ![Searching for Ptah and opening one of the columns that mention him](docs/screenshots/search.webp) |
+| Breasted's copy of 1901 appears in red over the trace, and Rothöhler's facsimile of 2004 in blue. | A search marks every place where a word occurs, and each mark opens its column. |
 
 ## Method
 
